@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Class Manager 365 – Tech Titans</title>
-  <meta name="description" content="Class Manager 365: Smart attendance & classroom tools—Face Recognition, MC Scanning, Permission Pass, Telegram Chat, optional Fever Detection with MLX90614.">
+  <meta name="description" content="Class Manager 365: Smart attendance & classroom tools—Face Recognition, MC Scanning, Permission Pass, Telegram Chat, optional Fever Detection with MLX90614. Paid product.">
   <meta property="og:title" content="Class Manager 365 – Tech Titans">
-  <meta property="og:description" content="Smart attendance & class tools: Face Recognition, MC Scanning, Permission Pass, Telegram Chat, Fever Detection.">
+  <meta property="og:description" content="Smart attendance & class tools: Face Recognition, MC Scanning, Permission Pass, Telegram Chat, Fever Detection. Paid product.">
   <meta property="og:type" content="website">
   <meta name="theme-color" content="#0f172a">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='16' fill='%2300e5ff'/%3E%3Cpath d='M20 28h60M36 28v44M64 28v44' stroke='%2300283c' stroke-width='8' stroke-linecap='round'/%3E%3C/svg%3E">
@@ -33,12 +33,12 @@
         <a href="#about" class="hover:text-white">About</a>
         <a href="#features" class="hover:text-white">Features</a>
         <a href="#how" class="hover:text-white">How it works</a>
-        <a href="#setup" class="hover:text-white">Setup</a>
         <a href="#privacy" class="hover:text-white">Privacy</a>
         <a href="#faq" class="hover:text-white">FAQ</a>
+        <a href="#contact" class="hover:text-white">Contact</a>
       </nav>
-      <a href="#setup" class="inline-flex items-center gap-2 rounded-xl px-4 py-2 bg-cyan-500 hover:bg-cyan-400 text-slate-900 font-semibold">
-        Get Started
+      <a href="#contact" class="inline-flex items-center gap-2 rounded-xl px-4 py-2 bg-cyan-500 hover:bg-cyan-400 text-slate-900 font-semibold">
+        Contact Sales
       </a>
     </div>
   </header>
@@ -49,19 +49,23 @@
     <div class="container mx-auto px-4 pt-16 pb-20 relative">
       <div class="grid lg:grid-cols-2 gap-10 items-center">
         <div>
-          <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">
+          <div class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs text-slate-300">
+            <span class="w-2 h-2 rounded-full bg-cyan-400"></span>
+            Paid product — request a demo
+          </div>
+          <h1 class="mt-3 text-4xl md:text-5xl font-extrabold leading-tight">
             Smart attendance & class tools
             <span class="block text-cyan-400">Face Recognition · MC Scan · Permission Pass · Chat · Fever Detection</span>
           </h1>
           <p class="mt-6 text-slate-300 text-lg">
-            Class Manager 365 is an all‑in‑one classroom operations hub. It uses OpenCV-based face
+            Class Manager 365 is an all‑in‑one classroom operations hub. It uses OpenCV‑based face
             recognition to mark attendance, scans and submits medical certificates, manages
             permission passes with face verification and timers, chats with the class group via Telegram,
             and optionally screens temperature using an MLX90614 IR sensor.
           </p>
           <div class="mt-8 flex flex-wrap gap-3">
             <a href="#features" class="rounded-xl px-4 py-2 bg-white text-slate-900 font-semibold hover:opacity-90">Explore features</a>
-            <a href="#setup" class="rounded-xl px-4 py-2 bg-slate-800 text-white border border-white/10 hover:bg-slate-800/60">Install & run</a>
+            <a href="#contact" class="rounded-xl px-4 py-2 bg-slate-800 text-white border border-white/10 hover:bg-slate-800/60">Request demo</a>
           </div>
         </div>
         <div class="relative">
@@ -101,12 +105,11 @@
     <div class="container mx-auto px-4">
       <h2 class="text-2xl md:text-3xl font-bold">What is Class Manager 365?</h2>
       <p class="mt-4 text-slate-300 leading-relaxed">
-        It’s a Windows‑friendly Python application built with <span class="text-cyan-300">OpenCV</span>,
-        optional <span class="text-cyan-300">face_recognition/dlib</span>,
-        and a streamlined UI layer. Attendance is marked when a known face is seen for a stable duration;
-        medical certificates are scanned with a countdown and sharpness score; pass usage is face‑verified and logged;
-        and a Telegram bot handles two‑way messaging directly from the sidebar. A temperature module using the
-        <span class="text-cyan-300">MLX90614</span> IR sensor can raise alerts for fever screening.
+        It’s a <span class="text-cyan-300">cross‑platform</span> Python application (<strong>Windows 10/11, Linux, Raspberry Pi OS, macOS</strong>) built with
+        <span class="text-cyan-300">OpenCV</span>, optional <span class="text-cyan-300">face_recognition/dlib</span>, and a streamlined UI layer. Attendance is
+        marked when a known face is seen for a stable duration; medical certificates are scanned with a countdown and
+        sharpness score; pass usage is face‑verified and logged; and a Telegram bot handles two‑way messaging directly from the
+        sidebar. A temperature module using the <span class="text-cyan-300">MLX90614</span> IR sensor can raise alerts for fever screening.
       </p>
     </div>
   </section>
@@ -124,9 +127,9 @@
           </div>
           <h3 class="font-semibold text-lg">Face Recognition</h3>
           <ul class="mt-3 space-y-2 text-slate-300 text-sm list-disc pl-5">
-            <li>Known-face encodings with distance margin checks</li>
+            <li>Known‑face encodings with distance margin checks</li>
             <li>Stability window to prevent false positives</li>
-            <li>Automatic on-time/late tagging and Excel export</li>
+            <li>Automatic on‑time/late tagging and Excel export</li>
           </ul>
         </div>
 
@@ -231,54 +234,6 @@
     </div>
   </section>
 
-  <!-- Setup -->
-  <section id="setup" class="py-16 border-t border-white/10 bg-slate-950/30">
-    <div class="container mx-auto px-4">
-      <h2 class="text-2xl md:text-3xl font-bold">Install &amp; run</h2>
-      <div class="mt-8 grid lg:grid-cols-2 gap-8">
-        <div class="space-y-4">
-          <h3 class="font-semibold text-lg">Requirements</h3>
-          <ul class="list-disc pl-5 text-slate-300 space-y-1">
-            <li>Windows 10/11 (works best with DirectShow camera backend)</li>
-            <li>Python 3.10+ and a working C/C++ build toolchain for <code>dlib</code> if using face recognition</li>
-            <li>Webcam; optional MLX90614 IR temperature sensor (I²C)</li>
-            <li>Telegram bot token and target group chat ID (optional but recommended)</li>
-          </ul>
-          <h3 class="font-semibold text-lg mt-6">Key Python packages</h3>
-          <pre class="bg-slate-800/70 rounded-xl p-4 text-sm overflow-x-auto"><code>pip install opencv-python numpy pandas python-dotenv apscheduler requests pyttsx3
-# Optional (for face recognition)
-pip install dlib face_recognition</code></pre>
-          <h3 class="font-semibold text-lg mt-6">.env example</h3>
-          <pre class="bg-slate-800/70 rounded-xl p-4 text-sm overflow-x-auto"><code>GMAIL_ADDRESS=your.sender@gmail.com
-GMAIL_APP_PASSWORD=app-password
-EMAIL_RECEIVER=recipient@example.com
-TELEGRAM_BOT_TOKEN=123456:ABC...
-TELEGRAM_CHAT_ID=-1001234567890
-# Optional camera/backend tweaks
-DISABLE_MSMF=1</code></pre>
-        </div>
-        <div class="space-y-4">
-          <h3 class="font-semibold text-lg">Folder layout</h3>
-          <pre class="bg-slate-800/70 rounded-xl p-4 text-sm overflow-x-auto"><code>project/
-├─ main.py
-├─ known_faces/           # PersonName.jpg/png
-├─ absence_letters/       # Saved MC images
-├─ chat_uploads/ | chat_downloads/
-├─ timetable.csv          # Day, Start, End, Subject
-├─ permission_pass_red.png / permission_pass_green.png (optional)
-└─ .env</code></pre>
-          <h3 class="font-semibold text-lg">Run</h3>
-          <pre class="bg-slate-800/70 rounded-xl p-4 text-sm overflow-x-auto"><code>python main.py --camera 0 --backend dshow
-# List camera names (Windows)
-python main.py --list-cameras
-# Use a specific device name
-python main.py --device-name "Integrated Camera"</code></pre>
-          <p class="text-slate-300">Place clear, frontal images in <code>known_faces/</code> (one file per person) before starting.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- Privacy -->
   <section id="privacy" class="py-16">
     <div class="container mx-auto px-4">
@@ -297,10 +252,21 @@ python main.py --device-name "Integrated Camera"</code></pre>
     <div class="container mx-auto px-4">
       <h2 class="text-2xl md:text-3xl font-bold">FAQ</h2>
       <div class="mt-8 grid md:grid-cols-2 gap-6">
+        <div class="rounded-2xl border border-white/10 bg-slate-800/40 p-6"><p class="font-semibold">Is this open‑source?</p><p class="mt-2 text-slate-300 text-sm">No. Class Manager 365 is a paid, licensed product. Contact us for pricing and licensing terms.</p></div>
         <div class="rounded-2xl border border-white/10 bg-slate-800/40 p-6"><p class="font-semibold">Do I need the MLX90614 to use the app?</p><p class="mt-2 text-slate-300 text-sm">No. Fever detection is optional; the rest of the system works with just a webcam.</p></div>
         <div class="rounded-2xl border border-white/10 bg-slate-800/40 p-6"><p class="font-semibold">Will this work without internet?</p><p class="mt-2 text-slate-300 text-sm">Yes. Attendance, MC scanning, and permission pass work offline. Telegram features require a connection.</p></div>
-        <div class="rounded-2xl border border-white/10 bg-slate-800/40 p-6"><p class="font-semibold">Can I use it without dlib/face_recognition?</p><p class="mt-2 text-slate-300 text-sm">Yes, but attendance/verification will be limited. You can still use MC scan and chat.</p></div>
-        <div class="rounded-2xl border border-white/10 bg-slate-800/40 p-6"><p class="font-semibold">Where do I change UI sizes/colors?</p><p class="mt-2 text-slate-300 text-sm">A central UI_CONFIG object controls dimensions, colors, and thresholds.</p></div>
+        <div class="rounded-2xl border border-white/10 bg-slate-800/40 p-6"><p class="font-semibold">Which platforms are supported?</p><p class="mt-2 text-slate-300 text-sm">Windows 10/11, Linux, Raspberry Pi OS, and macOS.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-16">
+    <div class="container mx-auto px-4 text-center">
+      <h2 class="text-3xl font-bold">Talk to sales</h2>
+      <p class="mt-3 text-slate-300">Interested in pricing, a trial, or a live demo? Get in touch and we’ll respond promptly.</p>
+      <div class="mt-6">
+        <a href="mailto:sales@techtitans.example?subject=Class%20Manager%20365%20Demo%20Request" class="inline-flex items-center gap-2 rounded-xl px-5 py-3 bg-cyan-500 hover:bg-cyan-400 text-slate-900 font-semibold">Email sales</a>
       </div>
     </div>
   </section>
@@ -311,9 +277,10 @@ python main.py --device-name "Integrated Camera"</code></pre>
       <h2 class="text-3xl font-bold">Ready to streamline your classroom?</h2>
       <p class="mt-3 text-slate-300">Deploy Class Manager 365 and automate the busywork—so you can focus on teaching.</p>
       <div class="mt-6 flex justify-center gap-3">
-        <a href="#setup" class="rounded-xl px-5 py-3 bg-cyan-500 hover:bg-cyan-400 text-slate-900 font-semibold">Install now</a>
+        <a href="#contact" class="rounded-xl px-5 py-3 bg-cyan-500 hover:bg-cyan-400 text-slate-900 font-semibold">Request demo</a>
         <a href="#features" class="rounded-xl px-5 py-3 bg-slate-800 text-white border border-white/10 hover:bg-slate-800/60">See features</a>
       </div>
+      <p class="mt-4 text-xs text-slate-400">Paid, licensed software.</p>
     </div>
   </section>
 
